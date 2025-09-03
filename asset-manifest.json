@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Expense-Tracker/static/css/main.d869a2d5.chunk.css",
+    "main.js": "/Expense-Tracker/static/js/main.49773d42.chunk.js",
+    "main.js.map": "/Expense-Tracker/static/js/main.49773d42.chunk.js.map",
+    "runtime-main.js": "/Expense-Tracker/static/js/runtime-main.02942f9d.js",
+    "runtime-main.js.map": "/Expense-Tracker/static/js/runtime-main.02942f9d.js.map",
+    "static/js/2.41811d79.chunk.js": "/Expense-Tracker/static/js/2.41811d79.chunk.js",
+    "static/js/2.41811d79.chunk.js.map": "/Expense-Tracker/static/js/2.41811d79.chunk.js.map",
+    "index.html": "/Expense-Tracker/index.html",
+    "static/css/main.d869a2d5.chunk.css.map": "/Expense-Tracker/static/css/main.d869a2d5.chunk.css.map",
+    "static/js/2.41811d79.chunk.js.LICENSE.txt": "/Expense-Tracker/static/js/2.41811d79.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.02942f9d.js",
+    "static/js/2.41811d79.chunk.js",
+    "static/css/main.d869a2d5.chunk.css",
+    "static/js/main.49773d42.chunk.js"
+  ]
+}
