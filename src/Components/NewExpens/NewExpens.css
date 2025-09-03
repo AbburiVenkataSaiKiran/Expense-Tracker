@@ -1,0 +1,65 @@
+.new-expense {
+  background-color: white;
+  padding: 1rem;
+  margin: 1rem;
+  
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  font-weight: bolder;
+  align-items: center;
+    input{
+        margin:1rem;
+        padding:0.5rem;
+        font-size:1.2rem;
+        border-radius:1rem;
+        outline:none;
+    }
+    /* Remove arrows in Chrome, Safari, Edge */
+    input[type=number]::-webkit-inner-spin-button, 
+    input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+    }
+    button{
+        width:8rem;
+        height:3rem;
+        border-radius:1rem;
+        color:white;
+        font-weight:bolder;
+        justify-self: end;
+        margin-right:5rem;
+        margin-top:1rem;
+        background-color: green;
+        border:none;
+        box-shadow: none;
+    }
+}
+
+.new-expense-btn{
+    
+    
+   text-align: center;
+    button{
+        background-color: green;
+        border-radius:1rem;
+        color:white;
+        font-weight:bolder;
+        height:3rem;
+    }
+}
+.cancel{
+    background-color: red;
+    color:black;
+}
+.new-expense__actions {
+    text-align: right;
+    gap: 1rem;
+}
+
+.new-expense__actions button {
+    margin-left: 1rem;
+}

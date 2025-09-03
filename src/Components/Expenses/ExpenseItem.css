@@ -1,0 +1,18 @@
+.expenseItem{
+    width:95%;
+    margin:1rem;
+    border-radius: 1rem;
+    font-weight: bold;
+    background-color: rgb(145, 150, 150);
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.amt{
+    background-color: green;
+    border:black solid 2px;
+    color: white;
+    border-radius:0.5rem;
+    margin: 1rem;;
+    padding:0.5rem;
+}

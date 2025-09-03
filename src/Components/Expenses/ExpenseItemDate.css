@@ -1,0 +1,19 @@
+.expenseItem_date {
+    border: black solid 2px;
+    background-color: white;
+    border-radius: 1rem;
+    padding-left:1rem;
+    padding-right: 1rem;
+    margin: 0.5rem;
+    width:5.5rem;
+    display:flex;
+    flex-direction: column;
+    /* justify-content:space-between; */
+    align-items: center;
+
+}
+.day{
+    font-size:1.5rem;
+    font-weight: bold;
+    color: black;
+}

@@ -1,0 +1,22 @@
+let dummyExpenses=[{ name: "Car Insurance", amt: "294.67", date: new Date(2020, 7, 14) },
+    { name: "Home Repairs", amt: "850.00", date: new Date(2020, 3, 23) },
+    { name: "Gym Equipment", amt: "599.99", date: new Date(2020, 11, 5) },
+    { name: "Office Desk", amt: "450.00", date: new Date(2021, 2, 12) },
+    { name: "Smart TV", amt: "799.49", date: new Date(2021, 2, 28) },
+    { name: "Kitchen Appliances", amt: "1250.00", date: new Date(2021, 5, 14) },
+    { name: "Gaming PC", amt: "1899.99", date: new Date(2021, 8, 19) },
+    { name: "Smartphone", amt: "999.99", date: new Date(2022, 1, 15) },
+    { name: "Home Theater", amt: "1499.99", date: new Date(2022, 4, 22) },
+    { name: "Electric Bike", amt: "1299.99", date: new Date(2022, 7, 8) },
+    { name: "Solar Panels", amt: "5999.99", date: new Date(2023, 2, 30) },
+    { name: "Smart Security System", amt: "899.99", date: new Date(2023, 5, 17) },
+    { name: "Lawn Equipment", amt: "749.99", date: new Date(2023, 8, 25) },
+    { name: "Living Room Furniture", amt: "2499.99", date: new Date(2023, 11, 11) },
+    { name: "Electric Car Charger", amt: "599.99", date: new Date(2024, 1, 5) },
+    { name: "Home Office Setup", amt: "1899.99", date: new Date(2024, 4, 20) },
+    { name: "Air Conditioning", amt: "3499.99", date: new Date(2024, 7, 15) },
+    { name: "Smart Appliances", amt: "2999.99", date: new Date(2025, 0, 8) },
+    { name: "Bathroom Renovation", amt: "4599.99", date: new Date(2025, 3, 22) },
+    { name: "Outdoor Patio Set", amt: "1299.99", date: new Date(2025, 6, 30) }];
+    
+export {dummyExpenses};
